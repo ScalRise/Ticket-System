@@ -22,7 +22,7 @@ Die Anwendung setzt bewusst das **CRU-Prinzip** (*Create, Read, Update*) um – 
 1. **Repository klonen:**
    ```bash
    git clone https://github.com
-   cd mini-ticket-system
+   cd Ticket-System
    ```
 
 2. **Datenbank anlegen:**
