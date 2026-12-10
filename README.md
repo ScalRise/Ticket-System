@@ -21,7 +21,7 @@ Die Anwendung setzt bewusst das **CRU-Prinzip** (*Create, Read, Update*) um – 
 
 1. **Repository klonen:**
    ```bash
-   git clone https://github.com
+ git clone https://github.com/ScalRise/Ticket-System.git
    cd Ticket-System
    ```
 
